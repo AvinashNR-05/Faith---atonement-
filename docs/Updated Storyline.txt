@@ -1,0 +1,108 @@
+FAITH: ATONEMENT
+UPDATED STORYLINE — DEVELOPMENT DRAFT
+
+All story additions below are proposals, not finalized canon.
+
+1. INSPIRATION
+FAITH: The Unholy Trinity uses a personal mystery in Chapter I, expanded religious horror and mythology in Chapter II, and a larger cult-related confrontation in Chapter III. Atonement will borrow this progression, not the original plot. Hidden notes, optional encounters, exorcising objects and alternate endings reward exploration.
+
+2. SETTING AND PREMISE
+October 13th, 1992
+Lancaut, Gloucestershire, England
+Protagonist: Father John Alfred
+Retain the original cinematic line: "13 years I've carried this sin."
+
+Proposed backstory: On October 13th, 1979, John participated in an unauthorized religious ritual, believing he could save Maria from an incurable illness. The ritual went wrong. Several people disappeared, Maria was presumed dead, and John concealed what happened.
+
+Thirteen years later John receives a letter in Maria's handwriting: "I'm still here."
+He returns to Lancaut. Exploration gradually reveals that Maria's possession may be a consequence of John's actions rather than the cause of the tragedy.
+
+3. STORY PROGRESSION
+ACT I — THE RETURN (5–10 minutes)
+> Existing opening cinematic, car crash and forest exploration.
+> Crucifix tutorial and scripted encounters.
+> Discover the shed and eventually locate the main house.
+
+ACT II — THE HOUSE (15–20 minutes)
+> Explore the rooms and encounter Maria.
+> Collect keys and evidence of the 1979 incident.
+> The house becomes increasingly hostile as discoveries are made.
+
+ACT III — THE CONFESSION (10–20 minutes)
+> Discover a hidden chamber beneath the house.
+> Reveal John's involvement in the incident and the identity of the white creature.
+
+ACT IV — ATONEMENT (5–10 minutes)
+> Final confrontation and consequential decision.
+> Ending depends on the player's discoveries and actions.
+
+4. PROPOSED WORLD MAP
+Outdoor areas:
+A — Crash site
+B — Forest hub (connects to A, C, D and E)
+C — House grounds, with access to main house and shed
+D — Old well
+E — Graveyard
+
+Indoor areas:
+Living room — main house hub
+Bedroom
+Study
+Attic
+Basement
+Hidden chamber — final encounter, accessed via basement
+Shed — optional side mystery
+
+Proposed connections: living room connects to bedroom, study and attic; study provides a route toward basement. Exact floor plan and room connections remain open to revision.
+
+5. HOUSE HORROR EVENTS
+> Family portrait changes to include John's face.
+> Silent telephone later rings with Maria's voice.
+> Something appears underneath the bed on a later visit.
+> Mirror reflection moves independently.
+> Locked basement door opens by itself.
+> White creature briefly crosses an empty corridor.
+> Clock starts running backwards.
+
+Use scripted triggers, sprite changes, sound effects, timers and story flags rather than complex enemy AI wherever possible.
+
+6. OPTIONAL SECRETS AND EASTER EGGS
+> Well: a voice repeats something John said thirteen years ago.
+> Graveyard: one gravestone bears John's name.
+> Shed: an old cassette recording contains evidence of the ritual.
+> Forest: using the crucifix on a particular tree reveals a hidden path.
+> Mirror: standing still for ten seconds triggers a secret apparition.
+> Personal Easter egg: hidden letter or message for the intended player.
+Some optional discoveries contribute to unlocking the true ending.
+
+7. PROPOSED ENDINGS
+DENIAL — John abandons the property without confronting his past.
+ABSOLUTION — John defeats the entity but never discovers the complete truth.
+ATONEMENT — John discovers the truth, accepts responsibility and breaks the cycle.
+Reuse environments and cinematic assets where practical.
+
+8. ONE-MONTH DEVELOPMENT PLAN
+Week 1: C/Raylib setup, movement, animation, collisions, map transitions, mobile input.
+Week 2: House interiors, forest, shed, inventory, journal, keys and interactions.
+Week 3: Scripted encounters, puzzles, audio, cinematics and endings.
+Week 4: Polish, debugging, mobile builds, performance and playtesting.
+
+Ambitious scope targets (not guaranteed):
+- 40–60 minutes of playtime
+- 5 outdoor areas
+- 6–7 indoor areas
+- 3 enemy types
+- 2 major confrontations
+- 12–15 lore notes
+- 4 puzzles
+- 5–6 Easter eggs
+- 3 endings
+- Approximately 70% indoor gameplay
+
+9. UNRESOLVED STORY DECISIONS
+- Who exactly is Maria to John?
+- What exactly happened in 1979?
+- What is the white creature?
+- Final room layout, puzzles, and ending requirements.
+
+The project should prioritize a complete, atmospheric story and mobile playability. All proposed details remain subject to revision.
